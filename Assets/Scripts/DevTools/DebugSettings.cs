@@ -1,0 +1,1 @@
+using UnityEngine;\n\npublic static class DebugSettings\n{\n#if DEVELOPMENT_BUILD || UNITY_EDITOR\n\tpublic static bool IsInvincible;\n\tpublic static void SetInvincible(bool value) { IsInvincible = value; }\n#else\n\tpublic static bool IsInvincible { get { return false; } }\n\tpublic static void SetInvincible(bool value) { }\n#endif\n}
